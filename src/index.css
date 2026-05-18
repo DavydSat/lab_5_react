@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Анімації */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fadeIn {
+    animation: fadeIn 0.3s ease;
+}
+
+.animate-slideIn {
+    animation: slideIn 0.3s ease;
+}
+
+/* Темна тема */
+body.dark-theme {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+}
+
+body.light-theme {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.dark-theme .bg-white {
+    background-color: #1e293b !important;
+}
+
+.dark-theme .bg-gray-50 {
+    background-color: #334155 !important;
+}
+
+.dark-theme .text-gray-700,
+.dark-theme .text-gray-600 {
+    color: #cbd5e1 !important;
+}
+
+.dark-theme .border-gray-200 {
+    border-color: #475569 !important;
+}
